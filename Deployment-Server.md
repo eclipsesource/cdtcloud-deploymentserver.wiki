@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 The Deployment Server is responsible for the communication between the Device Connectors and the Theia Extension.
 
@@ -6,36 +6,36 @@ It manages the hardware and distributes the deployments among the connected devi
 
 The Deployment Server also provides an AdminUI under [localhost:3001](http://localhost:3001) by default after initialization.
 
-## Requirements
+# Requirements
 
 - NodeJS Version >= 16.5.0
 - Yarn Version >= 1.22.18
 - PostgreSQL Server >= 14.3
 
-## Getting Started
+# Getting Started
 
 To have an easy installation and start of the CDT.cloud Services run the `./cdtcloud` script from the root directory.
 <br/>
 You can either run the Deployment Server [natively](#Quick-Start) on your system or in a [Docker](#Docker) container.
 
-### Quick Start
+## Quick Start
 
 A PostgreSQL Server needs to be running. It can run natively on the system or using Docker (`docker-compose up db` in the root directory).
 
-#### First Installation
+### First Installation
 
 1. Install the dependencies using `yarn install`
 2. On the first installation, initialize the database with `yarn run prisma migrate deploy`
 3. Generate DB Typings by running `yarn run prisma generate`
 4. To then seed the DB run `yarn run prisma db seed`
 
-#### Run the Deployment Server
+### Run the Deployment Server
 
 Run the server with `yarn run start`
 
 To set up the [AdminUI](../deployment-server-ui) natively on a system, please follow the corresponding [Wiki Page](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/AdminUI)
 
-### Docker
+## Docker
 
 1. Run the `./cdtcloud` script from the root directory
 2. Select `docker` to run the docker tools
@@ -43,11 +43,11 @@ To set up the [AdminUI](../deployment-server-ui) natively on a system, please fo
 4. You can use the `docker` section to attach and kill containers as well
 5. Head to [localhost:3001/api](http://localhost:3001/api)
 
-### Configuration
+## Configuration
 
 - Edit the **env** variables to adjust _Host_, _Database_ and _Environment_
 
-#### GCS support
+### GCS support
 
 - Add and set the following **env** variables
 ```
@@ -56,11 +56,11 @@ GOOGLE_CLOUD_BUCKET
 ```
 - Add a `.gcs_key.json` in `packages/deployment-server`
 
-#### Cloudflare support
+### Cloudflare support
 
 Cloudflare is supported but will cause issues with the Websockets, as Cloudflare restricts WS-Connections to only 100 seconds. Therefore the Websockets will reconnect every 100 seconds.
 
-#### Reverse Proxies
+### Reverse Proxies
 
 To support all features using a reverse proxy, certain configurations need to be made within the webserver.
 <br/>
