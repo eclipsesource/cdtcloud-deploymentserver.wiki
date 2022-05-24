@@ -7,7 +7,7 @@ Additionally, the service allows for an overall administration of the devices an
 
 # Getting Started
 
-We have implemented an auto-installation and start script [here](apps/main/main.sh) for a quick and easy start into the service.
+We have implemented an auto-installation and start script [here](https://github.com/eclipsesource/cdtcloud-deploymentserver/tree/main/apps/main/main.sh) for a quick and easy start into the service.
 
 For detailed instructions on how to start and adjust each service included in the CDT.cloud Deployment-Server please visit the individual packages.
 - [Deployment Server](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/Deployment-Server) by default running on [localhost:3001/api](http://localhost:3001/api)
