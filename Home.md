@@ -1,6 +1,4 @@
-CDT.cloud Deployment-Server
-
-## Introduction
+# CDT.cloud Deployment-Server
 
 The CDT.cloud Deployment-Server is a service for embedded deployment environments.
 <br/>
@@ -12,10 +10,10 @@ Additionally, the service allows for an overall administration of the devices an
 We have implemented an auto-installation and start script [here](apps/main/main.sh) for a quick and easy start into the service.
 
 For detailed instructions on how to start and adjust each service included in the CDT.cloud Deployment-Server please visit the individual packages.
-- [Deployment Server](packages/deployment-server) by default running on [localhost:3001/api](http://localhost:3001/api)
-- [AdminUI](packages/deployment-server-ui) after setting up the Deployment Server by default running on [localhost:3001](http://localhost:3001)
-- [Theia Extension](packages/theia-extension) by default running on [localhost:3000](http://localhost:3000)
-- [Device Connector](packages/device-connector)
+- [Deployment Server](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/Deployment-Server) by default running on [localhost:3001/api](http://localhost:3001/api)
+- [AdminUI](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/AdminUI) after setting up the Deployment Server by default running on [localhost:3001](http://localhost:3001)
+- [Theia Extension](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/Theia-Extension) by default running on [localhost:3000](http://localhost:3000)
+- [Device Connector](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/Device-Connector)
 
 ### Quick Start
 
