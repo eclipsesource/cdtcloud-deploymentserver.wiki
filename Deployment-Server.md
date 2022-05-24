@@ -1,4 +1,4 @@
-# Deployment Server
+# Introduction
 
 The Deployment Server is responsible for the communication between the Device Connectors and the Theia Extension.
 
