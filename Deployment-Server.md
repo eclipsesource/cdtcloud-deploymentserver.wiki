@@ -33,7 +33,7 @@ A PostgreSQL Server needs to be running. It can run natively on the system or us
 
 Run the server with `yarn run start`
 
-To set up the [AdminUI](../deployment-server-ui) natively on a system, please follow the corresponding [Wiki Page](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/AdminUI)
+To set up the AdminUI natively on a system, please follow the corresponding [Wiki Page](https://github.com/eclipsesource/cdtcloud-deploymentserver/wiki/AdminUI)
 
 ## Docker
 
